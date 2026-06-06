@@ -1,18 +1,18 @@
 # My First Project
 
-Welcom to my first GitHub project!
+Welcome to my first GitHub project!
 
-This is a simple project to lern how to use GitHub and open pull requests.
+This is a simple project to learn how to use GitHub and open pull requests.
 
-## Fetures
+## Features
 
 - Simple and clean
-- Easy to understnad
-- Open sorce
+- Easy to understand
+- Open source
 
 ## How to Use
 
-1. Clone the repositry
+1. Clone the repository
 2. Open the files
-3. Make you changes
+3. Make your changes
 4. Submit a pull request
